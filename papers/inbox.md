@@ -1,10 +1,10 @@
 ---
-title: "논문 인박스 — 2026-11-23"
-updated: 2026-11-23
+title: "논문 인박스 — 2026-11-30"
+updated: 2026-11-30
 kind: papers
 ---
 
-# 📬 논문 인박스 — 2026-11-23
+# 📬 논문 인박스 — 2026-11-30
 
 > 새 논문 **5편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
 > 세션에서 *"이번 주 새 논문 같이 보자"* 라고 하면 러너가 여기서 골라 준다.
@@ -16,28 +16,28 @@ kind: papers
 
 ## Semiconductor
 
-### 🆕 [Microstructure predicts cognition following deep brain stimulation in Parkinson's disease](https://doi.org/10.64898/2026.11.19.26368410)
-<sub>2026-11-20 · Lijiao Chen, Laura Witt, Alexander Calvano 외 · medRxiv · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [Pubertal timing is associated with white matter microstructure and mental health during adolescence](https://doi.org/10.21203/rs.3.rs-11806007/v1)
+<sub>2026-11-28 · Samuel Berkins, Sarah Whittle, Amanda Boyes 외 · Research Square · 🚧 Diamond structure · Crystal structure</sub>
 
-> Deep brain stimulation of the subthalamic nucleus (STN-DBS) effectively treats motor and non-motor symptoms in advanced Parkinson's disease (PD). However, 15-20 % of patients experience postoperative cognitive decline and identifying preoperative markers remains an unmet clinical need. In this prospective open-label study, we employed NODDI-DTI to investigate whether cerebral microstructure predic
+> Background Puberty is a period of increased risk for mental health problems, particularly among early maturing youth. However, underlying neurobiological mechanisms remain unclear. This study examined longitudinal associations between pubertal timing, white matter (WM) microstructure and mental health. Methods The analytical samples between comprised 6,370 and 3,350 participants from the Adolescen
 
-### 🆕 [ASTEROID, A Validated Annotated Dataset of Analytical Decisions in Graph Theory Based fMRI](https://doi.org/10.64898/2026.11.06.764858)
-<sub>2026-11-19 · Sana Hassan Imam · bioRxiv (Cold Spring Harbor Laboratory) · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [Stability analysis of a delayed tuned mass system with hysteretic damping](https://doi.org/10.1007/s40435-026-02395-5)
+<sub>2026-11-25 · Khogesh Kumar Rathore, Saurabh Biswas · International Journal of Dynamics and Control · 🚧 Diamond structure · Crystal structure</sub>
 
-> Graph theory-based functional magnetic resonance imaging (fMRI) studies use complex analytical pipelines, but methodological decisions are often reported in unstructured text, limiting systematic comparison and the design of multiverse analyses. Here, we describe ASTEROID, a structured annotation dataset derived from 156 graph theory-based human fMRI study publications. Its schema contains 125 lab
+> Tuned Mass Dampers (TMDs) are extensively used in structural and mechanical systems to suppress excessive vibrations by tuning their natural frequency to that of the primary structure. The stability characteristics of TMDs governed by ordinary differential equations have been widely investigated. However, systems incorporating time delays remain relatively unexplored due to their infinite-dimensio
 
-### 🆕 [Network-related variations of cerebrovascular status are correlated with cognitive control performance](https://doi.org/10.64898/2026.11.19.767869)
-<sub>2026-11-20 · Xiang Quan, Kathy A. Low, Patrycja Kałamała 외 · bioRxiv (Cold Spring Harbor Laboratory) · 🚧 Three-tiered Impurity Control</sub>
+### 🆕 [Automated Batch-Variable Selection for ComBat-Based Radiomic Harmonization](https://doi.org/10.48550/arxiv.2611.34618)
+<sub>2026-11-25 · Jose Lozano-Montoya, Gemma Urbanos, Carmen Prieto-de-la-Lastra 외 · arXiv · 🚧 Diamond structure · Crystal structure</sub>
 
-> Cerebrovascular health has emerged as a crucial factor in influencing cognitive decline in aging, including cognitive control and fluid intelligence. Previous studies have largely relied on peripheral assessments of vascular health due to the paucity of global and regional estimates of cerebrovascular status. This study uses the pulse relaxation function (PReFx), a measure of pulse-wave shape base
+> ComBat harmonizes multicentre radiomic features, but batch variables are usually chosen manually, without a standardized criterion across image acquisition parameters. We propose ParsiComBat, which selects acquisition parameters for ComBat, balancing batch-effect removal against feature-structure preservation and abstaining when technical variation is negligible. ParsiComBat ranks candidate acquis
 
-### ✅ [The Llama 3 herd of models](https://hal.science/hal-05414211)
-<sub>2025-12-26 · Grattafiori, Aaron, Abhimanyu Dubey, Jauhri, Abhinav 외 · HAL</sub>
+### ✅ [2 OLMo 2 Furious](https://doi.org/10.48550/arxiv.2501.00656)
+<sub>2025-01-01 · Team OLMo, Walsh, Pete, Luca Soldaini 외 · arXiv</sub>
 
-> Modern artificial intelligence (AI) systems are powered by foundation models. This paper presents a new set of foundation models, called Llama 3. It is a herd of language models that natively support multilinguality, coding, reasoning, and tool usage. Our largest model is a dense Transformer with 405B parameters and a context window of up to 128K tokens. This paper presents an extensive empirical 
+> We present OLMo 2, the next generation of our fully open language models. OLMo 2 includes a family of dense autoregressive language models at 7B, 13B and 32B scales with fully released artifacts -- model weights, full training data, training code and recipes, training logs and thousands of intermediate checkpoints. In this work, we describe our modified model architecture and training recipe, focu
 
-### ✅ [Cosmos World Foundation Model Platform for Physical AI](https://doi.org/10.48550/arxiv.2501.03575)
-<sub>2025-01-07 · NVIDIA, :, Niket Agarwal 외 · arXiv (Cornell University)</sub>
+### ✅ [Olmo 3](https://doi.org/10.48550/arxiv.2512.13961)
+<sub>2025-12-15 · Team OLMo, :, Allyson Ettinger 외 · arXiv</sub>
 
-> Physical AI needs to be trained digitally first. It needs a digital twin of itself, the policy model, and a digital twin of the world, the world model. In this paper, we present the Cosmos World Foundation Model Platform to help developers build customized world models for their Physical AI setups. We position a world foundation model as a general-purpose world model that can be fine-tuned into cu
+> We introduce Olmo 3, a family of state-of-the-art, fully-open language models at the 7B and 32B parameter scales. Olmo 3 model construction targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall. This release includes the entire model flow, i.e., the full lifecycle of the family of models, including every stage, checkpoint, data point, a
 
