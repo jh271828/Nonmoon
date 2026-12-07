@@ -1,12 +1,12 @@
 ---
-title: "논문 인박스 — 2026-11-30"
-updated: 2026-11-30
+title: "논문 인박스 — 2026-12-07"
+updated: 2026-12-07
 kind: papers
 ---
 
-# 📬 논문 인박스 — 2026-11-30
+# 📬 논문 인박스 — 2026-12-07
 
-> 새 논문 **5편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
+> 새 논문 **7편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
 > 세션에서 *"이번 주 새 논문 같이 보자"* 라고 하면 러너가 여기서 골라 준다.
 > 다 읽을 필요 없다 — **제목과 초록만 훑고 1편만 골라** 깊게 보는 편이 낫다.
 
@@ -16,28 +16,41 @@ kind: papers
 
 ## Semiconductor
 
-### 🆕 [Pubertal timing is associated with white matter microstructure and mental health during adolescence](https://doi.org/10.21203/rs.3.rs-11806007/v1)
-<sub>2026-11-28 · Samuel Berkins, Sarah Whittle, Amanda Boyes 외 · Research Square · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [MRI-free OPM-MEG recovers medial temporal lobe theta during scene imagination](https://doi.org/10.1162/imag.a.1517)
+<sub>2026-12-02 · Conor Thornberry, Prathiksha Math, Margarida Cohen Serra 외 · Imaging Neuroscience · 🚧 Diamond structure · Crystal structure</sub>
 
-> Background Puberty is a period of increased risk for mental health problems, particularly among early maturing youth. However, underlying neurobiological mechanisms remain unclear. This study examined longitudinal associations between pubertal timing, white matter (WM) microstructure and mental health. Methods The analytical samples between comprised 6,370 and 3,350 participants from the Adolescen
+> Optically pumped magnetometer magnetoencephalography (OPM-MEG) offers a wearable, movement-tolerant alternative to conventional cryogenic MEG, placing sensors closer to the scalp and, in principle, improving sensitivity to deep sources. This is advantageous for examining subcortical structures that are affected by ageing, disorders and disease, such as the hippocampus. However, it remains unclear 
 
-### 🆕 [Stability analysis of a delayed tuned mass system with hysteretic damping](https://doi.org/10.1007/s40435-026-02395-5)
-<sub>2026-11-25 · Khogesh Kumar Rathore, Saurabh Biswas · International Journal of Dynamics and Control · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [Digital Sovereignty Is Won, Not Defended](https://doi.org/10.5281/zenodo.24840590)
+<sub>2026-12-04 · Kai Zenner, Gregor Schumacher · Zenodo (CERN European Organization for Nuclear Research) · 🚧 Three-tiered Impurity Control</sub>
 
-> Tuned Mass Dampers (TMDs) are extensively used in structural and mechanical systems to suppress excessive vibrations by tuning their natural frequency to that of the primary structure. The stability characteristics of TMDs governed by ordinary differential equations have been widely investigated. However, systems incorporating time delays remain relatively unexplored due to their infinite-dimensio
+> This paper argues that Europe’s digital sovereignty strategy misallocates resources by replicating technologies in markets already dominated by entrenched incumbents. Drawing on successive technology shifts and the economics of switching costs, it explains how strategic control emerges from indispensable market positions. It proposes two complementary tracks: building positions in emerging technol
 
-### 🆕 [Automated Batch-Variable Selection for ComBat-Based Radiomic Harmonization](https://doi.org/10.48550/arxiv.2611.34618)
-<sub>2026-11-25 · Jose Lozano-Montoya, Gemma Urbanos, Carmen Prieto-de-la-Lastra 외 · arXiv · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](https://doi.org/10.48550/arxiv.2612.05885)
+<sub>2026-12-03 · Weicheng Xue, Xiansong Huang, Renjie Lv 외 · arXiv · 🚧 Three-tiered Impurity Control</sub>
 
-> ComBat harmonizes multicentre radiomic features, but batch variables are usually chosen manually, without a standardized criterion across image acquisition parameters. We propose ParsiComBat, which selects acquisition parameters for ComBat, balancing batch-effect removal against feature-structure preservation and abstaining when technical variation is negligible. ParsiComBat ranks candidate acquis
+> HyperInfraRSI is an agent-driven performance optimization system for distributed model training. A planning agent uses traces from the HyperParallel training framework to propose changes to code or configuration. A trial controller checks numerical behavior, verifies which implementation ran and times complete optimizer updates without profiling. At fixed work, each confirmed gain establishes the 
 
-### ✅ [2 OLMo 2 Furious](https://doi.org/10.48550/arxiv.2501.00656)
-<sub>2025-01-01 · Team OLMo, Walsh, Pete, Luca Soldaini 외 · arXiv</sub>
+### ✅ [Learning to (Learn at Test Time): RNNs with Expressive Hidden States](https://doi.org/10.48550/arxiv.2407.04620)
+<sub>2025-10-06 · Yu Ming Sun, Li, Xinhao, Karan Dalal 외 · International Conference on Machine Learning</sub>
 
-> We present OLMo 2, the next generation of our fully open language models. OLMo 2 includes a family of dense autoregressive language models at 7B, 13B and 32B scales with fully released artifacts -- model weights, full training data, training code and recipes, training logs and thousands of intermediate checkpoints. In this work, we describe our modified model architecture and training recipe, focu
+> Self-attention performs well in long context but has quadratic complexity. Existing RNN layers have linear complexity, but their performance in long context is limited by the expressive power of their hidden states. We present a practical framework for instantiating sequence modeling layers with linear complexity and expressive hidden states. The key idea is to make the hidden state a machine lear
 
-### ✅ [Olmo 3](https://doi.org/10.48550/arxiv.2512.13961)
-<sub>2025-12-15 · Team OLMo, :, Allyson Ettinger 외 · arXiv</sub>
+### ✅ [CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion](https://doi.org/10.1145/3689031.3696098)
+<sub>2025-03-30 · Jiayi Yao, Hanchen Li, Yuhan Liu 외 · European Conference on Computer Systems</sub>
 
-> We introduce Olmo 3, a family of state-of-the-art, fully-open language models at the 7B and 32B parameter scales. Olmo 3 model construction targets long-context reasoning, function calling, coding, instruction following, general chat, and knowledge recall. This release includes the entire model flow, i.e., the full lifecycle of the family of models, including every stage, checkpoint, data point, a
+> Large language models (LLMs) often incorporate multiple text chunks in their inputs to provide the necessary contexts. To speed up the prefill of the long LLM inputs, one can pre-compute the KV cache of a text and re-use the KV cache when the context is reused as the prefix of another LLM input. However, the reused text chunks are not always the input prefix, which makes precomputed KV caches not 
+
+
+## HBM Fundamentals
+
+### ✅ [VersaTile: Flexible Tiled Architectures via Associative Processors](https://doi.org/10.1145/3716873)
+<sub>2025-06-30 · Kailin Yang, José F. Martínez · ACM Transactions on Architecture and Code Optimization</sub>
+
+> As modern applications demand more data, processing-in-memory (PIM) architectures have emerged to address the challenges of data movement and parallelism. In this article, we propose VersaTile, a heterogeneous, fully CMOS-based tiled architecture that combines conventional out-of-order (OoO) superscalar CPUs and associative processors (APs), a type of CAM-based PIM core. Both CPUs and APs leverage
+
+### ✅ [SparsePIM+: Accelerating SpMV on HBM-based PIM via logic-die accumulators with opportunistic TSV utilization](https://doi.org/10.1016/j.sysarc.2026.103896)
+<sub>2026-06-19 · Taewoon Kang, Namhun Kim, Geonwoo Choi 외 · Journal of Systems Architecture</sub>
+
+> _(초록이 공개돼 있지 않다 — 제목·저널로 판단하거나 원문을 열어 보자.)_
 
