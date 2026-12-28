@@ -1,10 +1,10 @@
 ---
-title: "논문 인박스 — 2026-12-21"
-updated: 2026-12-21
+title: "논문 인박스 — 2026-12-28"
+updated: 2026-12-28
 kind: papers
 ---
 
-# 📬 논문 인박스 — 2026-12-21
+# 📬 논문 인박스 — 2026-12-28
 
 > 새 논문 **5편** — 🆕 신간(최근 14일, 최신순) + ✅ 검증(최근 2년, 인용순). 🚧 = 내 막힌 길목과 닿는 논문.
 > 세션에서 *"이번 주 새 논문 같이 보자"* 라고 하면 러너가 여기서 골라 준다.
@@ -16,28 +16,28 @@ kind: papers
 
 ## Semiconductor
 
-### 🆕 [Hormonal modulation of brain control energy across the menstrual cycle: a network control theory study](https://doi.org/10.1038/s41598-026-84909-x)
-<sub>2026-12-19 · Hyun Soo Park, Hoyeon Kim, Yerim Kwak 외 · Scientific Reports · 🚧 Three-tiered Impurity Control · Diamond structure</sub>
+### 🆕 [Attitude and Behavior of Millennials in Maharashtra towards Organic Food](https://doi.org/10.36948/ijfmr.2026.v08i06.94592)
+<sub>2026-12-25 · Dipti Mahajan, Shailesh Kasande · International Journal For Multidisciplinary Research · 🚧 Diamond structure · Crystal structure</sub>
 
-> Extensive research shows the menstrual cycle shapes brain structure and function, yet these domains are typically studied separately. To bridge this gap and illuminate the structure-function link driving female brain dynamics, this study applied network control theory across two primary analyses. First, by mapping the daily functional state trajectory of a single densely sampled female participant
+> This research paper investigates the attitudes and behavior of millennials in Maharashtra toward organic food consumption. The research aims to understand the key factors shaping their perceptions, purchasing intentions, preferences, and actual buying behavior. Research Methodology: Using a quantitative survey approach, data were collected through a detailed, structured questionnaire. In this ongo
 
-### 🆕 [Signal-injection recoverability and the limits of layer-specific inference in decomposed EEG functional connectivity graphs](https://doi.org/10.3389/fninf.2026.2018358)
-<sub>2026-12-18 · Abdullah Almohammadi · Frontiers in Neuroinformatics · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [The Architecture Bottleneck: Efficiency, Structure, and the Limits of Intelligent Flow](https://doi.org/10.5281/zenodo.25643572)
+<sub>2026-12-25 · Jessica Fox · Zenodo (CERN European Organization for Nuclear Research) · 🚧 Diamond structure · Crystal structure</sub>
 
-> Introduction Layer-specific analyses of electroencephalography (EEG) functional-connectivity graphs can attribute state-related information to components such as electrode geometry, nodal effects and higher-order residual structure. Such interpretations require evidence that the analysis can detect that layer's information. Methods This exploratory study evaluated that requirement by decomposing a
+> Under bounded energy, heat, wiring, and behavioral-time constraints, adaptive intelligence does not scale primarily with raw electrical quantity or brute-force compute; it scales with how efficiently an architecture compresses, routes, and preserves patterned flow. In the human cortex, biophysical energy audits show that long-distance communication consumes roughly 3.5 W of ATP compared with 0.1 W
 
-### 🆕 [Association of nocturnal hypoxemia measured by T90 with gray matter volume and white matter microstructure in obstructive sleep apnea: a 5-year single-center retrospective cross-sectional MRI study](https://doi.org/10.3389/fnint.2026.1978934)
-<sub>2026-12-18 · Er Liu, Yi Li, Qing Zhang 외 · Frontiers in Integrative Neuroscience · 🚧 Diamond structure · Crystal structure</sub>
+### 🆕 [Midsagittal Corpus Callosum Parameterization: A Framework for Spatially Detailed Diffusion MR Imaging Analysis](https://doi.org/10.1162/imag.a.1536)
+<sub>2026-12-23 · Caio Santana, Catherine A. Lebel, Richard Frayne 외 · Imaging Neuroscience · 🚧 Diamond structure · Crystal structure</sub>
 
-> Background Nocturnal oxygenation impairment in obstructive sleep apnea is not fully characterized by respiratory-event frequency alone. We examined cross-sectional associations between T90, the percentage of total sleep time with oxygen saturation below 90%, and structural and diffusion MRI measures in patients with obstructive sleep apnea. Methods This single-center retrospective cross-sectional 
+> The corpus callosum (CC) is the largest white matter structure in the human brain and plays a central role in interhemispheric communication. Diffusion MR imaging is widely used to investigate microstructural organization, but commonly used analysis approaches have important limitations. Voxel-based methods rely heavily on accurate inter-subject registration and smoothing choices, tract-based spat
 
-### ✅ [Artificial Intelligence Index Report 2026](https://doi.org/10.48550/arxiv.2606.15708)
-<sub>2026-04-14 · Sha Sajadieh, Loredana Fattorini, Raymond Perrault 외 · arXiv · 🚧 Diamond structure · Crystal structure</sub>
+### ✅ [ACE2: accurately learning subseasonal to decadal atmospheric variability and forced responses](https://doi.org/10.1038/s41612-025-01090-0)
+<sub>2025-05-29 · Oliver Watt‐Meyer, Brian Henn, Jeremy McGibbon 외 · npj Climate and Atmospheric Science</sub>
 
-> Welcome to the ninth edition of the AI Index report. As AI continues to advance rapidly, the question becomes whether the systems built around it can keep up. Governance frameworks, evaluation methods, education systems, and the data infrastructure needed to track AI's impact are struggling to match the pace of the technology itself. That gap between what AI can do and how prepared we are to manag
+> Existing machine learning models of weather variability are not formulated to enable assessment of their response to varying external boundary conditions such as sea surface temperature and greenhouse gases. Here we present ACE2 (Ai2 Climate Emulator version 2) and its application to reproducing atmospheric variability over the past 80 years on timescales from days to decades. ACE2 is a 450M-param
 
-### ✅ [Resource-efficient Algorithms and Systems of Foundation Models: A Survey](https://doi.org/10.1145/3706418)
-<sub>2025-01-09 · Mengwei Xu, Dongqi Cai, Wangsong Yin 외 · ACM Computing Surveys</sub>
+### ✅ [Direct3D-S2: Gigascale 3D Generation Made Easy with Spatial Sparse Attention](https://doi.org/10.52202/085713-5688)
+<sub>2025-01-01 · Shuang Wu, Youtian Lin, Feihu Zhang 외 · neural information processing systems</sub>
 
-> Large foundation models, including large language models, vision transformers, diffusion, and large language model based multimodal models, are revolutionizing the entire machine learning lifecycle, from training to deployment. However, the substantial advancements in versatility and performance these models offer come at a significant cost in terms of hardware resources. To support the growth of 
+> Generating high-resolution 3D shapes using volumetric representations such as Signed Distance Functions (SDFs) presents substantial computational and memory challenges. We introduce Direct3D-S2, a scalable 3D generation framework based on sparse volumes that achieves superior output quality with dramatically reduced training costs. Our key innovation is the Spatial Sparse Attention (SSA) mechanism
 
